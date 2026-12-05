@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: >-
+  If you use this method or code in your research, please cite the technical
+  report given under preferred-citation.
+type: software
+title: >-
+  Following the Bottleneck: A Lightweight Solution to the IEEE BigData 2026 Cup
+  TrafficFlowBench
+abstract: >-
+  Code and frozen models of Team Anton's entry in the IEEE BigData 2026 Cup
+  TrafficFlowBench, 8th of 801 teams in the final ranking. TrafficFlowBench asks
+  for freeway speed and flow where detectors are missing, for 30-min forecasts of
+  which links will be queued, and for path flows, on corridors whose evaluation
+  months are generated independently of the training months. The solution follows
+  the freeway bottleneck: a new queue is forecast from each bottleneck's breakdown
+  risk, a conditional-logit choice of the bottleneck that breaks first, and that
+  bottleneck's queue extent; adjacent links that enter and leave a queue together
+  form co-switching groups that serve as one spatial unit; and a gap model reads
+  the boundaries of the 90-min intervals in which the whole corridor is
+  unobserved. Gradient-boosted trees and small regressions carry the whole
+  solution, which trains and runs on a laptop CPU with about 0.5 GB of models and
+  tables, and one script rebuilds the submitted file byte for byte.
+authors:
+  - family-names: Kuo
+    given-names: Kuan-Ting
+    affiliation: Department of Biomechatronics Engineering, National Taiwan University
+    email: kuantingkuo@ntu.edu.tw
+repository-code: https://github.com/kuokuant-oss/Lightweight-Solution-to-the-IEEE-BigData-2026-Cup-TrafficFlowBench-Competition
+url: https://github.com/kuokuant-oss/Lightweight-Solution-to-the-IEEE-BigData-2026-Cup-TrafficFlowBench-Competition
+license: MIT
+date-released: "2026-11-21"
+keywords:
+  - traffic state estimation
+  - queue forecasting
+  - freeway bottleneck breakdown
+  - co-switching link groups
+  - physics-informed machine learning
+  - conditional logit
+  - distribution shift
+  - lightweight gradient boosting
+  - TrafficFlowBench
+  - IEEE BigData Cup 2026
+preferred-citation:
+  type: report
+  title: >-
+    Following the Bottleneck: A Lightweight Solution to the IEEE BigData 2026 Cup
+    TrafficFlowBench
+  authors:
+    - family-names: Kuo
+      given-names: Kuan-Ting
+      affiliation: Department of Biomechatronics Engineering, National Taiwan University
+      email: kuantingkuo@ntu.edu.tw
+  institution:
+    name: Team Anton, IEEE BigData Cup 2026 TrafficFlowBench
+  year: 2026
+  month: 11
+  url: https://github.com/kuokuant-oss/Lightweight-Solution-to-the-IEEE-BigData-2026-Cup-TrafficFlowBench-Competition

@@ -1,5 +1,29 @@
 # Following the Bottleneck: A Lightweight Solution to the IEEE BigData 2026 Cup TrafficFlowBench
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/Cite-CITATION.cff-blue.svg)](CITATION.cff)
+
+> [!IMPORTANT]
+> **Citation.** If you use this method or code in your research, please cite the following
+> reference. The code is free to use under the [MIT License](LICENSE); please acknowledge it by
+> citing the technical report. The **Cite this repository** button in the sidebar gives the same
+> reference in APA and BibTeX, from [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@techreport{kuo2026bottleneck,
+  author      = {Kuo, Kuan-Ting},
+  title       = {Following the Bottleneck: A Lightweight Solution to the {IEEE} {BigData} 2026 Cup {TrafficFlowBench}},
+  institution = {Team Anton, IEEE BigData Cup 2026 TrafficFlowBench},
+  type        = {Technical Report},
+  year        = {2026},
+  month       = nov,
+  url         = {https://github.com/kuokuant-oss/Lightweight-Solution-to-the-IEEE-BigData-2026-Cup-TrafficFlowBench-Competition}
+}
+```
+
+Contact: Kuan-Ting Kuo, Research Assistant, Department of Biomechatronics Engineering, National
+Taiwan University · kuantingkuo@ntu.edu.tw · kuo.kuant@gmail.com
+
 **Final ranking: 8th of 801 teams (Top 10) in the IEEE Big Data Cup 2026 TrafficFlowBench.** The
 organisers reran this code and verified the reproduced submission.
 
@@ -154,7 +178,7 @@ report/                    technical report (PDF)
 audit/                     Task 2 truncation audit (delete everything after T, rerun, compare)
 third_party/               licence texts of the included third-party code
 checksums.txt              SHA256 of every file; check with `shasum -a 256 -c checksums.txt`
-TRAINING.md  CHANGES_FROM_ORIGINAL.md  THIRD_PARTY_NOTICES.md  LICENSE
+TRAINING.md  CHANGES_FROM_ORIGINAL.md  THIRD_PARTY_NOTICES.md  LICENSE  CITATION.cff
 ```
 
 File and folder names keep the prefixes they had during development (`review_20260925/round2`,
